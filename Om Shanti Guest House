@@ -1,0 +1,239 @@
+
+
+om-shanti-guesthouse.zip | |-- index.html |-- style.css
+
+
+---
+
+index.html:
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Shanti Guest House - Rawatbhata, Rajasthan</title>
+    <meta name="description" content="Om Shanti Guest House Rawatbhata offers peaceful and comfortable stay with clean rooms, family rooms, and deluxe rooms. Book your stay now!">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Om Shanti Guest House</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#location">Location</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Welcome to Om Shanti Guest House</h2>
+        <p>Peaceful & Comfortable Stay in Rawatbhata, Rajasthan</p>
+        <a href="https://wa.me/919521894709" class="btn">Book via WhatsApp</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Om Shanti Guest House is located at Bariel, Adarsh Nagar, Rawatbhata, District Chittorgarh – 323307, Rajasthan, India. We provide clean and comfortable rooms for travelers, families, and business visitors with friendly hospitality and essential amenities.</p>
+    </section>
+
+    <section id="rooms">
+        <h2>Rooms & Facilities</h2>
+        <div class="room">
+            <h3>Deluxe Room</h3>
+            <p>Comfortable room with modern amenities, AC, TV and attached bathroom.</p>
+        </div>
+        <div class="room">
+            <h3>Standard Room</h3>
+            <p>Budget room with clean facilities, fan, and basic amenities.</p>
+        </div>
+        <div class="room">
+            <h3>Family Room</h3>
+            <p>Perfect for families, spacious and well-maintained.</p>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-images">
+            <img src="https://images.unsplash.com/photo-1560347876-aeef00ee58a1" alt="Guest House Exterior">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Deluxe Room">
+            <img src="https://images.unsplash.com/photo-1582719478250-18bbc8c64409" alt="Hospitality Image">
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Location</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.878346196616!2d75.774534215432!3d24.695237684112344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396b6a788b1f34d1%3A0xabc123!2sOm%20Shanti%20Guest%20House%2C%20Rawatbhata!5e0!3m2!1sen!2sin!4v1707560000000!5m2!1sen!2sin" 
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Address: Bariel, Adarsh Nagar, Rawatbhata, Chittorgarh – 323307, Rajasthan, India</p>
+        <p>📞 Phone: <a href="tel:+919521894709">+91‑9521894709</a></p>
+        <p>📧 Email: <a href="mailto:omshanti.rooms@gmail.com">omshanti.rooms@gmail.com</a></p>
+
+        <form action="mailto:omshanti.rooms@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Om Shanti Guest House. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
+
+---
+
+style.css:
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fffdf9;
+    color: #333;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+#hero {
+    background: url('https://images.unsplash.com/photo-1590490351538-d03bfa29346d') center/cover no-repeat;
+    height: 350px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#hero h2 {
+    font-size: 36px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+#hero p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.btn {
+    background: #27ae60;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #1e8449;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+.room, .gallery-images img {
+    margin: 10px auto;
+    max-width: 90%;
+    border-radius: 8px;
+}
+
+.room {
+    padding: 15px;
+    background: #f4f4f4;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.gallery-images {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.gallery-images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.map-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: auto;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+form button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+    background: #1e8449;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
